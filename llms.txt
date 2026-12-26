@@ -10,7 +10,11 @@
 ## Open-source repositories
 - [ai-tc](https://github.com/akasecurity/ai-tc): AI Traffic Control. Checks every prompt and tool call an AI coding agent makes before it runs.
 - [ai-tc-docs](https://akasecurity.github.io/ai-tc-docs/): Documentation for AI-TC.
-- [aka-claude-tools](https://github.com/akasecurity/aka-claude-tools): A hardened baseline for Claude Code.
+- [aka-claude-tools](https://github.com/akasecurity/aka-claude-tools): Guards for Claude Code, plus a hardened baseline: clean context, locked credentials, guarded egress.
+- [aka-codex-tools](https://github.com/akasecurity/aka-codex-tools): Guards for the Codex CLI: stops risky commands and removes known keys and tokens from tool output.
+- [aka-agy-tools](https://github.com/akasecurity/aka-agy-tools): Guards for the Antigravity CLI: stops risky commands and removes known keys and tokens from tool output.
+- [aka-pi-tools](https://github.com/akasecurity/aka-pi-tools): Guards for the Pi coding agent: stops risky commands and removes known keys and tokens from tool output.
+- [aka-opencode-tools](https://github.com/akasecurity/aka-opencode-tools): Guards for OpenCode: stops risky commands and removes known keys and tokens from tool output.
 - [preflight-skills](https://github.com/akasecurity/preflight-skills): An independent multi-model review crew for coding agents. Report-only.
 - [oUpdate](https://github.com/akasecurity/oUpdate): An open-source package firewall that reviews each new package release before it lands.
-- [marketplace](https://github.com/akasecurity/marketplace): One place to install the AKA tools across Claude Code, Codex and more.
+- [marketplace](https://github.com/akasecurity/marketplace): One place to install ai-tc, aka-claude-tools and preflight-skills.
